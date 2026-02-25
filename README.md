@@ -1,22 +1,23 @@
-#ITZFIZZ Hero Scroll Animation 🚗
+# 🚗 ITZFIZZ – Scroll Driven Hero Animation
 
-A premium scroll-based hero animation built using Next.js, React, Tailwind CSS, and GSAP.
+A premium scroll-based hero section built using **Next.js, React, Tailwind CSS, and GSAP**.
 
-Features
+---
 
-Full-screen hero section
+## ✨ Features
 
-Letter-spaced animated headline
+- Full-screen hero section  
+- Letter-spaced animated headline  
+- Staggered intro animation (headline + stats)  
+- Scroll-linked car motion using GSAP ScrollTrigger  
+- Smooth transform-based animations  
+- Fully responsive layout  
 
-Staggered intro animation (headline + stats)
+---
 
-Scroll-linked car motion using GSAP ScrollTrigger
+## 🚀 Run Locally
 
-Smooth, transform-based animations for performance
-
-Responsive layout
-
-Run Locally
+```bash
 git clone https://github.com/your-username/itzfizz-hero-animation.git
 cd itzfizz-hero-animation
 npm install
